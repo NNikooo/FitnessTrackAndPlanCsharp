@@ -1,0 +1,174 @@
+[
+  {
+    "Id": 1,
+    "Name": "Morning Strength Training",
+    "Datetime": "2026-05-20T07:30:00",
+    "Type": "Strength",
+    "Duration": 75,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "Squat",
+        "Sets": 4,
+        "Reps": 0
+      },
+      {
+        "Id": 2,
+        "Name": "Bench Press",
+        "Sets": 4,
+        "Reps": 8
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Name": "Goalkeeper Reaction Training",
+    "Datetime": "2026-05-20T16:00:00",
+    "Type": "Goalkeeper",
+    "Duration": 60,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "Reaction Saves",
+        "Sets": 5,
+        "Reps": 10
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Name": "Cardio Run",
+    "Datetime": "2026-05-21T06:45:00",
+    "Type": "Cardio",
+    "Duration": 45,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "Easy Run",
+        "Sets": 1,
+        "Reps": 1
+      }
+    ]
+  },
+  {
+    "Id": 4,
+    "Name": "Mobility Session",
+    "Datetime": "2026-05-21T19:00:00",
+    "Type": "Mobility",
+    "Duration": 30,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "Hip Mobility",
+        "Sets": 3,
+        "Reps": 12
+      }
+    ]
+  },
+  {
+    "Id": 5,
+    "Name": "Football Team Training",
+    "Datetime": "2026-05-22T17:30:00",
+    "Type": "Football",
+    "Duration": 90,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "Passing Drills",
+        "Sets": 4,
+        "Reps": 15
+      }
+    ]
+  },
+  {
+    "Id": 6,
+    "Name": "Upper Body Strength",
+    "Datetime": "2026-05-23T08:00:00",
+    "Type": "Strength",
+    "Duration": 80,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "Pull Ups",
+        "Sets": 5,
+        "Reps": 8
+      }
+    ]
+  },
+  {
+    "Id": 7,
+    "Name": "Recovery Mobility",
+    "Datetime": "2026-05-23T20:00:00",
+    "Type": "Mobility",
+    "Duration": 25,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "Foam Rolling",
+        "Sets": 2,
+        "Reps": 10
+      }
+    ]
+  },
+  {
+    "Id": 8,
+    "Name": "Sprint Intervals",
+    "Datetime": "2026-05-24T07:00:00",
+    "Type": "Cardio",
+    "Duration": 40,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "100m Sprints",
+        "Sets": 10,
+        "Reps": 1
+      }
+    ]
+  },
+  {
+    "Id": 9,
+    "Name": "Goalkeeper Diving Practice",
+    "Datetime": "2026-05-24T18:00:00",
+    "Type": "Goalkeeper",
+    "Duration": 70,
+    "Exercises": [
+      {
+        "Id": 1,
+        "Name": "High Diving Saves",
+        "Sets": 4,
+        "Reps": 8
+      }
+    ]
+  },
+  {
+    "Id": 10,
+    "Name": "Light_recovery_session",
+    "Datetime": "2026-05-25T09:30:00",
+    "Type": "Other",
+    "Duration": 20,
+    "Exercises": [
+      {
+        "Id": 2,
+        "Name": "Exercise_2",
+        "Sets": 4,
+        "Reps": 5
+      }
+    ]
+  },
+  {
+    "Id": 11,
+    "Name": "Test",
+    "Datetime": "2026-05-25T15:30:00",
+    "Type": "Strength",
+    "Duration": 60,
+    "Exercises": []
+  },
+  {
+    "Id": 12,
+    "Name": "safds",
+    "Datetime": "2026-05-01T21:02:00",
+    "Type": "Other",
+    "Duration": 60,
+    "Exercises": []
+  }
+]

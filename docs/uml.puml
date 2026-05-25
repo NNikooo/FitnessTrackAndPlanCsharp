@@ -1,0 +1,150 @@
+@startuml Fitness Track And Plan
+
+class TrainingExercise {
+    +Id : int
+    +Name : string
+    +Sets : int
+    +Reps : int
+    +ToString() : string
+}
+
+class TrainingUnit {
+    +Id : int
+    +Name : string
+    +Datetime : DateTime
+    +Type : TrainingType
+    +Duration : int
+    +Exercises : List<TrainingExercises>
+    +ToString() : string
+}
+
+enum TrainingType {
+    Strength
+    Cardio
+    Mobility
+    Football
+    Goalkeeper
+    Other
+}
+
+class TrainingUnitService {
+    -storage : TrainingUnitStorage
+
+    +GetAllTrainingUnits() : List<TrainingUnit>
+    +GetAllTodaysTrainings() : List<TrainingUnit>
+    +GetAllYesterdaysTrainings() : List<TrainingUnit>
+    +GetAllTommorowsTrainings() : List<TrainingUnit>
+    +GetAllCloseToTodayTrainings() : List<TrainingUnit>
+    +GetAllDateIntervalTrainings(from : DateTime?, to : DateTime?) : List<TrainingUnit>
+
+    +AddTrainingUnit(unit : TrainingUnit) : void
+    +UpdateTrainingUnit(id : int, name : string?, duration : int?, datetime : DateTime?, trainingType : TrainingType?) : void
+    +DeleteTrainingUnit(id : int) : void
+
+    +AddExercise(trgId : int, newExercise : TrainingExercise) : void
+    +UpdateExercise(trainingId : int, exerciseId : int, name : string?, sets : int?, reps : int?) : void
+    +DeleteExercise(trainingId : int, exerciseId : int) : void
+}
+
+class TrainingUnitStorage {
+    -FilePath : string
+
+    +Load() : List<TrainingUnit>
+    +Save(trainingUnits : List<TrainingUnit>) : void
+}
+
+class CommandHandler {
+    -commands : List<Command>
+
+    +CommandHandler()
+    +Handle(args : string[]) : void
+}
+
+class Program {
+    +Main(args : string[]) : void
+}
+
+class InputHelper {
+    {static} +GetArgumentValue(args : string[], name : string) : string
+}
+
+abstract class Command {
+    +Name : string
+    +Desc : string
+    +Help : string
+
+    +Execute(args : string[]) : void
+    +print() : void
+    +ShowHelp() : void
+}
+
+class HelpCommand
+class TrainingUnitCommands
+class ExerciseCommands
+
+Command <|-- HelpCommand
+Command <|-- TrainingUnitCommands
+Command <|-- ExerciseCommands
+
+
+
+class AddExerciseWindow {
+    -trainingId : int
+
+    +AddExerciseWindow()
+    +AddExerciseWindow(trainingId : int)
+
+    -SaveExercise(sender : object?, e : RoutedEventArgs) : void
+    -ExitWindow(sender : object?, e : RoutedEventArgs) : void
+}
+
+class AddTrainingUnitWindow {
+
+    +AddTrainingUnitWindow()
+
+    -SaveTrainingUnit(sender : object?, e : RoutedEventArgs) : void
+}
+
+class MainWindow {
+
+    +MainWindow()
+
+    -OpenTrainingUnitsWindow(sender : object?, e : RoutedEventArgs) : void
+    -OpenAddTrainingUnitWindow(sender : object?, e : RoutedEventArgs) : void
+    -ExitApplication(sender : object?, e : RoutedEventArgs) : void
+}
+
+class TrainingUnitsWindow {
+
+    +TrainingUnitsWindow()
+
+    -DeleteSelectedTraining(sender : object?, e : RoutedEventArgs) : void
+    -OpenAddExerciseWindow(sender : object?, e : RoutedEventArgs) : void
+    -RefreshTrainingUnits() : void
+    -ExitWindow(sender : object?, e : RoutedEventArgs) : void
+}
+
+Program --> CommandHandler
+CommandHandler --> Command
+
+Command --> TrainingUnitService
+TrainingUnitService --> TrainingUnitStorage
+TrainingUnitStorage --> TrainingUnit
+TrainingUnit --> TrainingExercise
+TrainingUnit --> TrainingType
+
+MainWindow --> TrainingUnitsWindow
+MainWindow --> AddTrainingUnitWindow
+TrainingUnitsWindow --> AddExerciseWindow
+
+TrainingUnitsWindow --> TrainingUnitService
+AddTrainingUnitWindow --> TrainingUnitService
+AddExerciseWindow --> TrainingUnitService
+
+TrainingUnit "1" *-- "0..*" TrainingExercise
+TrainingUnitService ..> TrainingExercise
+
+TrainingUnitCommands ..> InputHelper
+ExerciseCommands ..> InputHelper
+
+@enduml

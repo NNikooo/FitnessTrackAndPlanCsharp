@@ -1,0 +1,48 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1200" d:DesignHeight="800"
+        x:Class="FitnessTrackAndPlan.UI.MainWindow"
+        Title="FitnessTrackAndPlan.UI"
+        Background="#1a1a1a">
+
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Spacing="20">
+            <TextBlock Text="FitnessTrackAndPlan"
+                       FontSize="32"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Foreground="#7cfc00"></TextBlock>
+            <Button Content="Show training units"
+                    Width="250"
+                    Height="45"
+                    HorizontalAlignment="Center"
+                    HorizontalContentAlignment="Center"
+                    VerticalContentAlignment="Center"
+                    Click="OpenTrainingUnitsWindow"
+                    ></Button>
+            <Button Content="Add training unit"
+                    Width="250"
+                    Height="45"
+                    HorizontalAlignment="Center"
+                    HorizontalContentAlignment="Center"
+                    VerticalContentAlignment="Center"
+                    Click="OpenAddTrainingUnitWindow"></Button>
+            <Button Content="Exit"
+                    Width="250"
+                    Height="45"
+                    HorizontalAlignment="Center"
+                    HorizontalContentAlignment="Center"
+                    VerticalContentAlignment="Center"
+                    Click="ExitApplication"></Button>
+
+        </StackPanel>
+    </Grid>
+
+
+
+</Window>

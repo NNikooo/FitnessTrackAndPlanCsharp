@@ -1,0 +1,28 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1200" d:DesignHeight="800"
+        x:Class="FitnessTrackAndPlan.UI.TrainingUnitsWindow"
+        Title="Training Units"
+        Background="#1a1a1a">
+
+        <StackPanel Margin="20" Spacing="15">
+                <TextBlock Text="Training Units"
+                           FontSize="28"
+                           FontWeight="Bold"></TextBlock>
+                <ListBox x:Name="TrainingUnitsListBox"
+                         Height="380"></ListBox>
+                <Button Content="Delete selected training"
+                        Height="40"
+                        Click="DeleteSelectedTraining"></Button>
+                <Button Content="Add exercise to selected training"
+                        Height="40"
+                        Click="OpenAddExerciseWindow"/>
+                <Button Content="Exit"
+                        Height="40"
+                        Click="ExitWindow"></Button>
+                <TextBlock x:Name="MessageTextBlock"
+                           Foreground="Red"/>
+        </StackPanel>
+</Window>

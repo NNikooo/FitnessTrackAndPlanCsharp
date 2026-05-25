@@ -1,0 +1,32 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1200" d:DesignHeight="800"
+        x:Class="FitnessTrackAndPlan.UI.AddExerciseWindow"
+        Title="Add Exercise"
+        Background="#1a1a1a">
+        <StackPanel Margin="25" Spacing="12">
+                <TextBlock Text="Add Exercise"
+                           FontSize="26"
+                           FontWeight="Bold" />
+
+                <TextBlock Text="Name" />
+                <TextBox x:Name="NameTextBox" />
+
+                <TextBlock Text="Sets" />
+                <NumericUpDown x:Name="SetsInput" Minimum="1" Maximum="100" Value="3" />
+
+                <TextBlock Text="Reps" />
+                <NumericUpDown x:Name="RepsInput" Minimum="1" Maximum="500" Value="10" />
+
+                <Button Content="Save exercise"
+                        Height="40"
+                        Click="SaveExercise" />
+                <Button Content="Exit"
+                        Height="40"
+                        Click="ExitWindow"></Button>
+
+                <TextBlock x:Name="MessageTextBlock" />
+        </StackPanel>
+</Window>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FitnessTrackAndPlan.CLI/FitnessTrackAndPlan.CLI.csproj" />
+  <Project Path="FitnessTrackAndPlan.Core/FitnessTrackAndPlan.Core.csproj" />
+  <Project Path="FitnessTrackAndPlan.UI/FitnessTrackAndPlan.UI.csproj" />
+</Solution>
